@@ -1,0 +1,39 @@
+{
+  "name": "gazai",
+  "version": "0.1.0",
+  "description": "Create GAZAI Creator Studio characters and stories for Anini from your AI app: write drafts, order art and music with your tokens, send a work to Anini, and read how it performs.",
+  "author": {
+    "name": "GAZAI",
+    "url": "https://gazai.ai"
+  },
+  "homepage": "https://gazai.ai",
+  "repository": "https://github.com/gazai-io/gazai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "gazai",
+    "anini",
+    "creator-studio",
+    "characters",
+    "image-generation"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./codex.mcp.json",
+  "interface": {
+    "displayName": "GAZAI Creator Studio",
+    "shortDescription": "Create characters for Anini",
+    "longDescription": "Create GAZAI Creator Studio characters and stories for Anini from your AI app: write drafts, order art and music with your tokens, send a work to Anini, and read how it performs. You sign in to GAZAI, choose what the app may do and set a daily token limit. Going public on Anini always happens in the GAZAI editor.",
+    "developerName": "GAZAI",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://gazai.ai",
+    "privacyPolicyURL": "https://gazai.ai/privacy-policy",
+    "termsOfServiceURL": "https://gazai.ai/terms-of-service",
+    "defaultPrompt": [
+      "Draft a new Creator Studio character from my idea.",
+      "Show my Creator Studio works and what each still needs.",
+      "How did my published works perform this month?"
+    ],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "gazai",
+  "owner": {
+    "name": "GAZAI",
+    "url": "https://gazai.ai"
+  },
+  "description": "Plugins that connect AI apps to GAZAI.",
+  "plugins": [
+    {
+      "name": "gazai",
+      "source": "./plugins/gazai",
+      "description": "Create GAZAI Creator Studio characters and stories for Anini from your AI app: write drafts, order art and music with your tokens, send a work to Anini, and read how it performs."
+    }
+  ]
+}

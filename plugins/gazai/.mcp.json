@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gazai": {
+      "type": "http",
+      "url": "https://gazai.ai/api/mcp"
+    }
+  }
+}

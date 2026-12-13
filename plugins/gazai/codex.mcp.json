@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "gazai": {
+      "type": "streamable-http",
+      "url": "https://gazai.ai/api/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://gazai.ai/api/mcp/authorize",
+            "tokenUrl": "https://gazai.ai/api/mcp/token",
+            "registrationUrl": "https://gazai.ai/api/mcp/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "gazai",
+  "interface": {
+    "displayName": "GAZAI"
+  },
+  "plugins": [
+    {
+      "name": "gazai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gazai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
