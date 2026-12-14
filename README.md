@@ -42,9 +42,9 @@ ChatGPT, Grok Build, Muse and any app that supports remote MCP servers can conne
 
 ## What you control
 
-- **Permissions.** On the GAZAI sign-in page you tick what the app may do: view models, generate, read or edit Creator Studio drafts, send works to Anini privately, upload pictures, view performance, view earnings.
+- **Permissions.** On the GAZAI sign-in page you tick what the app may do: view models, generate, read or edit Creator Studio drafts, send works to Anini privately, record your declarations and publish after asking you, upload pictures, view performance, view earnings.
 - **Spending.** You set a daily token limit for each app. The app tells you the token cost before it generates.
-- **Going public.** An AI app cannot publish a work. It hands you a link, and you confirm in the GAZAI editor.
+- **Going public.** The age rating, the rights confirmation and going public are yours to decide. Unless you allow more, the app hands you a link and you do these in the GAZAI editor. If you tick the separate permission to record your declarations and publish, the app asks you in the chat each time and acts on your answer. GAZAI cannot check that the app asked, so tick it only for an app you trust. A remix always goes public in the editor.
 - **Disconnecting.** **AI connections** on GAZAI lists every connected app, and you can disconnect any of them.
 
 The plugin holds no key and no password.
