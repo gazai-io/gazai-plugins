@@ -101,7 +101,7 @@ The age rating, the rights confirmation, public or private, and accepting a deli
 To publish, in this order: nothing is left in `missing` (that includes the rating and the confirmed rights), they tell you to publish it, you set `visibility: "public"`, then call `creator_sync_to_anini` with `release: "public"` and follow the delivery. Setting visibility alone publishes nothing. If the work is not complete, the call fails with `missing_required_fields` and the list of what is left. Each item has `how`: what to do to complete it. Walk the creator through the list one item at a time: do the `ai_app` items yourself (ask before anything that costs tokens), ask them the `creator` items, then set public again.
 
 - A remix is published in the editor only (`remix_release_in_editor`, `public_release_in_editor`): give them the `publishUrl`.
-- When a delivery stops in `needs_input` with warnings, tell the creator each warning in plain words and ask whether they accept it. Pass the ones they accept as `acknowledgedWarnings` to `creator_retry_delivery`. Never accept one they have not read. On `warnings_in_editor` they accept them in the editor: you do not have `creator_set_declarations`, or it is a warning only the editor can explain.
+- When a delivery stops in `needs_input` with warnings, tell the creator each warning in plain words and ask whether they accept it. Pass the ones they accept as `acknowledgedWarnings` to `creator_retry_delivery`. Never accept one they have not read. On `warnings_in_editor` you do not have `creator_set_declarations`: they accept them in the editor.
 - Do not say a work is public until the delivery has `succeeded`, or, when they publish in the editor, until they tell you.
 
 ## How the works are doing
@@ -133,7 +133,7 @@ To publish, in this order: nothing is left in `missing` (that includes the ratin
 | `public_release_not_confirmed`, `work_is_private` | The draft and your call disagree about public or private | Ask the creator which they want, then set it and call again |
 | `content_rating_required` | A work needs a rating before it can be public | Ask the creator for the rating |
 | `missing_required_fields` | A work can be public only when nothing is missing; the error lists what is left | Fill in the `ai_app` items, ask the creator for the `creator` items, then set public again |
-| `warnings_in_editor` | This warning is accepted in the editor | Give them the `publishUrl`; they accept it in the sync dialog |
+| `warnings_in_editor` | You may not accept warnings for the creator | Give them the `publishUrl`; they accept it in the sync dialog |
 | `email_verification_required` | The email is not verified | They verify it on GAZAI |
 
 For any other code, tell the creator it did not work and what you were doing. Do not invent a cause.
