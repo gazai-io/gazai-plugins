@@ -1,7 +1,7 @@
 {
   "name": "gazai",
-  "version": "0.3.1",
-  "description": "Create GAZAI Creator Studio characters and stories for Anini from your AI app: write drafts, order art and music with your tokens, send a work to Anini, and read how it performs.",
+  "version": "0.3.2",
+  "description": "Use GAZAI from your AI app: create Creator Studio characters and stories for Anini, order art and music with your tokens, send a work to Anini and read how it performs, and run or build GAZAI AI tools.",
   "author": {
     "name": "GAZAI",
     "url": "https://gazai.ai"
@@ -14,7 +14,8 @@
     "anini",
     "creator-studio",
     "characters",
-    "image-generation"
+    "image-generation",
+    "ai-tools"
   ],
   "privacyPolicyUrl": "https://gazai.ai/privacy-policy"
 }

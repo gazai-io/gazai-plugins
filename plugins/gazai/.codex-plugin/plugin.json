@@ -1,7 +1,7 @@
 {
   "name": "gazai",
-  "version": "0.3.1",
-  "description": "Create GAZAI Creator Studio characters and stories for Anini from your AI app: write drafts, order art and music with your tokens, send a work to Anini, and read how it performs.",
+  "version": "0.3.2",
+  "description": "Use GAZAI from your AI app: create Creator Studio characters and stories for Anini, order art and music with your tokens, send a work to Anini and read how it performs, and run or build GAZAI AI tools.",
   "author": {
     "name": "GAZAI",
     "url": "https://gazai.ai"
@@ -14,14 +14,15 @@
     "anini",
     "creator-studio",
     "characters",
-    "image-generation"
+    "image-generation",
+    "ai-tools"
   ],
   "skills": "./skills/",
   "mcpServers": "./codex.mcp.json",
   "interface": {
-    "displayName": "GAZAI Creator Studio",
-    "shortDescription": "Create characters for Anini",
-    "longDescription": "Create GAZAI Creator Studio characters and stories for Anini from your AI app: write drafts, order art and music with your tokens, send a work to Anini, and read how it performs. You sign in to GAZAI, choose what the app may do and set a daily token limit. Going public on Anini happens in the GAZAI editor, unless you allow the app to publish after asking you.",
+    "displayName": "GAZAI",
+    "shortDescription": "Anini characters and AI tools",
+    "longDescription": "Use GAZAI from your AI app: create Creator Studio characters and stories for Anini, order art and music with your tokens, send a work to Anini and read how it performs, and run or build GAZAI AI tools. You sign in to GAZAI, choose what the app may do and set a daily token limit. Going public on Anini happens in the GAZAI editor, unless you allow the app to publish after asking you. An AI tool the app builds stays private until you approve publishing it.",
     "developerName": "GAZAI",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],
@@ -31,7 +32,7 @@
     "defaultPrompt": [
       "Draft a new Creator Studio character from my idea.",
       "Show my Creator Studio works and what each still needs.",
-      "How did my published works perform this month?"
+      "Find a GAZAI AI tool for my picture and tell me what it costs."
     ],
     "composerIcon": "./assets/logo.png",
     "logo": "./assets/logo.png"
